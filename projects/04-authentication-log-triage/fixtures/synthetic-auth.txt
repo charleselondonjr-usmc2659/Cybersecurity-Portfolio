@@ -1,0 +1,9 @@
+Dec 10 10:00:01 lab-server sshd[1001]: Failed password for invalid user demo from 192.0.2.20 port 45001 ssh2
+Dec 10 10:00:03 lab-server sshd[1002]: Failed password for labuser from 192.0.2.20 port 45002 ssh2
+Dec 10 10:00:05 lab-server sshd[1003]: Failed password for labuser from 192.0.2.20 port 45003 ssh2
+Dec 10 10:00:07 lab-server sshd[1004]: Failed password for labuser from 192.0.2.30 port 45004 ssh2
+Dec 10 10:00:09 lab-server sshd[1005]: Accepted publickey for labuser from 192.0.2.40 port 45005 ssh2
+Dec 10 10:00:11 lab-server sshd[1006]: Failed password for invalid user demo from 2001:db8::20 port 45006 ssh2
+Dec 10 10:00:13 lab-server sshd[1007]: Failed password for invalid user demo from 2001:db8::20 port 45007 ssh2
+Dec 10 10:00:15 lab-server sshd[1008]: Connection closed by 192.0.2.20 port 45008 [preauth]
+Dec 10 10:00:17 lab-server cron[1009]: Routine task completed
